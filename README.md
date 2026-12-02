@@ -1,85 +1,23 @@
-<p align="center">
-  <img src="./profile-header-v4.svg" width="100%" alt="Роман Елистратов — Backend-разработчик · Python и Java" />
-</p>
+# Привет, я Роман 👋
 
-<p align="center">
-  <a href="mailto:mr.roman.elistratov@mail.ru"><img src="https://img.shields.io/badge/Почта-Написать-182333?style=flat-square&logo=maildotru&logoColor=6ee7db" alt="Написать на почту" /></a>
-  <a href="https://codeforces.com/profile/roblrash"><img src="https://img.shields.io/badge/Codeforces-Олимпиады-182333?style=flat-square&logo=codeforces&logoColor=92a4ff" alt="Codeforces" /></a>
-  <a href="https://www.leetcode.com/roblrash"><img src="https://img.shields.io/badge/LeetCode-Алгоритмы-182333?style=flat-square&logo=leetcode&logoColor=efc77b" alt="LeetCode" /></a>
-</p>
+Backend-разработчик на Python и Java. Учусь на ФКН ВШЭ, на программе «Дизайн и разработка информационных продуктов».
 
-## Обо мне
+Сейчас работаю в МТС. До этого проходил стажировку в Т-Банке, где разработал backend сервиса автоматической проверки кода для Центрального университета. В 2025 году занял 1-е место в командном финале PROD в роли тимлида и backend-разработчика.
 
-Привет! Я Роман, backend-разработчик из Москвы. Создаю API и сервисы на **Python и Java**. Люблю превращать продуктовые идеи в работающие приложения.
+## Проекты
 
-- **Т-Банк** — 6 месяцев стажировки в backend-разработке на Python и FastAPI.
-- **Победитель PROD** — 1-е место в командном финале; тимлид и разработчик.
-- **ФКН НИУ ВШЭ** — учусь на программе «Дизайн и разработка информационных продуктов».
-- **Интересы** — backend-разработка, проектирование API и алгоритмы.
-
-## Избранные проекты
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### FraudCore
-**Мониторинг транзакций и объяснимый скоринг**
-
-Backend на Java для асинхронной обработки банковских транзакций через Kafka, проверки антифрод-правил и работы аналитиков с подозрительными операциями.
-
-JWT-аутентификация · аудит действий · Prometheus и Grafana
-
-**Java 21 · Spring Boot · Kafka · PostgreSQL**
-
-[Посмотреть код →](https://github.com/Roblrash/FraudCore)
-
-</td>
-<td width="50%" valign="top">
-
-### BookIT
-**Бронирование мест в коворкинге**
-
-Командный проект финала PROD: backend на FastAPI для бронирования рабочих мест, управления пользователями и администрирования.
-
-Яндекс OAuth · интеграция с Telegram · S3-совместимое хранилище
-
-**Python · FastAPI · PostgreSQL · Redis · Docker**
-
-[Backend →](https://github.com/Roblrash/2025-final-command-team-17-LokalkaTeamBackend) · [Frontend →](https://github.com/Roblrash/2025-final-command-team-17-LokalkaTeam-Frontend)
-
-</td>
-</tr>
-</table>
-
-<details>
-<summary><b>Другие проекты</b></summary>
-
-<br />
-
-- [GeometryAPI](https://github.com/Roblrash/GeometryAPI) — REST API на ASP.NET Core для работы с геометрическими фигурами: DTO, валидация и Entity Framework Core.
-- [PROD 2025 · Индивидуальный финал](https://github.com/Roblrash/2025-final-individual-Roblrash) — моё решение индивидуального финала.
-
-</details>
+| Проект | Описание |
+| --- | --- |
+| [FraudCore](https://github.com/Roblrash/FraudCore) | Учебный антифрод-сервис с асинхронной обработкой транзакций. Java, Spring Boot, Kafka. |
+| [BookIT](https://github.com/Roblrash/2025-final-command-team-17-LokalkaTeamBackend) | Сервис бронирования рабочих мест в коворкинге. Командный проект PROD 2025 на FastAPI. |
+| [HSE AI Agent](https://github.com/Roblrash/HSE_AIAgent) | Локальный LLM-агент с поддержкой MCP, скиллов и оценки качества. Python, Ollama. |
 
 ## Технологии
 
-| Направление | Стек |
-| :--- | :--- |
-| **Языки** | Python · Java · C++ |
-| **Backend** | FastAPI · Spring Boot · SQLAlchemy · Spring Data JPA |
-| **Данные и обмен сообщениями** | PostgreSQL · Redis · Apache Kafka |
-| **Инфраструктура** | Docker · Docker Compose · Kubernetes · Git · MinIO / S3 |
-| **Мониторинг** | Prometheus · Grafana |
-| **Тестирование** | JUnit 5 · Mockito · Testcontainers |
-
-## Сейчас в фокусе
-
-Разрабатываю сервисы с понятными API, полезными тестами и мониторингом. Углубляю знания Java и Spring. Интересуюсь практическим применением AI в продуктах.
+**Backend:** Python, Java, FastAPI, Spring Boot  
+**Данные:** PostgreSQL, Redis, Kafka  
+**Инфраструктура:** Docker, Kubernetes, Prometheus, Grafana
 
 ---
 
-<p align="center">
-  <b>Давайте создавать полезные продукты.</b><br />
-  <a href="mailto:mr.roman.elistratov@mail.ru">mr.roman.elistratov@mail.ru</a>
-</p>
+[Telegram](https://t.me/It_Roblrash) · [Email](mailto:mr.roman.elistratov@mail.ru) · [Codeforces](https://codeforces.com/profile/roblrash) · [LeetCode](https://leetcode.com/roblrash)
